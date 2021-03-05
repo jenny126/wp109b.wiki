@@ -141,3 +141,7 @@ https://www.w3schools.com/html/html_css.asp
 # CSS
 https://www.w3schools.com/css/css_boxmodel.asp
 # 表格
+# 表單
+```html
+<label for="fname">First name:</label><br>
+```
