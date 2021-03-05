@@ -120,5 +120,8 @@ USA
 <h1 style="border:15px solid Violet;">Hello World</h1>
 ```
 目前尚未了解虛線邊框(待補)
+https://www.webtech.tw/info.php?tid=%E5%A6%82%E4%BD%95%E6%9B%BFHTMLDIV%E5%8D%80%E5%A1%8A%E5%A2%9E%E5%8A%A0%E9%82%8A%E6%A1%86%E6%95%88%E6%9E%9C
 
 # CSS使用以大量變更格式
+https://www.w3schools.com/html/html_css.asp
+
