@@ -16,3 +16,18 @@
 <p style="color:red;">This is a red paragraph.</p>
 ```
 *最好的方法是用css寫(之後會說)
+#語言
+```html
+<!DOCTYPE html>
+<html lang="en">
+<body>
+...
+</body>
+</html>
+```
+#title
+```html
+<p title="I'm a tooltip">This is a paragraph.</p>
+```
+游標放在內裩標題處會有附加框框
+eg:https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_title
