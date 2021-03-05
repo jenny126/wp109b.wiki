@@ -67,3 +67,55 @@ line breaks
 
 ## 各種特別字體
 https://www.w3schools.com/html/html_formatting.asp
+
+#引用
+```html
+<p>Here is a quote from WWF's website:</p>
+<blockquote cite="http://www.worldwildlife.org/who/index.html">
+For 50 years, WWF has been protecting the future of nature.
+The world's leading conservation organization,
+WWF works in 100 countries and is supported by
+1.2 million members in the United States and
+close to 5 million globally.
+```
+
+# 短引號
+```html
+<p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>
+```
+
+# 有底線的引用
+```html
+<p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+```
+#地址(斜體)
+```html
+<address>
+Written by John Doe.<br>
+Visit us at:<br>
+Example.com<br>
+Box 564, Disneyland<br>
+USA
+</address>
+```
+#斜體的標題
+```html
+<p><cite>The Scream</cite> by Edvard Munch. Painted in 1893.</p>
+```
+
+# 反方向顯示文字
+```html
+<bdo dir="rtl">This text will be written from right to left</bdo>
+```
+# 附註
+```html
+<!-- This is a comment -->
+<p>This is a paragraph.</p>
+```
+
+# 外框顏色
+```html
+<h1 style="border:2px solid Tomato;">Hello World</h1>
+<h1 style="border:2px solid DodgerBlue;">Hello World</h1>
+<h1 style="border:15px solid Violet;">Hello World</h1>
+```
