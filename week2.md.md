@@ -116,6 +116,9 @@ USA
 # 外框顏色
 ```html
 <h1 style="border:2px solid Tomato;">Hello World</h1>
-<h1 style="border:2px solid DodgerBlue;">Hello World</h1>
+<h1 style="border:2px solid DodgerBlue ;">Hello World</h1>
 <h1 style="border:15px solid Violet;">Hello World</h1>
 ```
+目前尚未了解虛線邊框(待補)
+
+# CSS使用以大量變更格式
