@@ -139,11 +139,24 @@ https://www.w3schools.com/html/html_css.asp
 # CSS排版
 https://www.w3schools.com/css/css_boxmodel.asp
 # Html Link
-## target 
+## _target 
 ### self(可以在該頁面中抵達連結的網址)
+```html
+<a href="https://www.w3schools.com/" target="_self">Visit W3Schools!</a> 
+```
+### _blank(在新分頁中開啟連結)
 ```html
 <a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a> 
 ```
+### _parent(在副頁籤中打開網址)
+```html
+<a href="https://www.w3schools.com/" target="_parent">Visit W3Schools!</a> 
+``` 
+### _top(在最頂層的視窗打開網址)
+```html
+<a href="https://www.w3schools.com/" target="_top">Visit W3Schools!</a> 
+```
+* 補充:https://www.itread01.com/p/632662.html
 # 表格
 # 表單
 ```html
