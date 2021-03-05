@@ -15,3 +15,4 @@
 ```html
 <p style="color:red;">This is a red paragraph.</p>
 ```
+*最好的方法是用css寫(之後會說)
