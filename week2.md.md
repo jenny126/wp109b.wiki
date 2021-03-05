@@ -66,6 +66,18 @@ line breaks
 ```
 
 ## 各種特別字體
+```html
+<p><b>HTML</b>
+            <strong>contains</strong>
+            <i>several </i>
+            <em>elements</em>
+            <mark> for</mark> 
+            <small>text </small>  
+            <del>with </del>
+            <ins>aaaaaa</ins>
+            <sub>special</sub>
+            <sup> meaning.</sup></p>
+```
 https://www.w3schools.com/html/html_formatting.asp
 
 #引用
