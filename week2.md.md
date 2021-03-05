@@ -32,9 +32,11 @@
 ```
 游標放在內文或標題處會有附加框框
 eg:https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_title
-# 大小
+# 字體大小
 ```html
 <h1 style="font-size:60px;">Heading 1</h1>
+<h1 style="font-size:300%;">This is a heading</h1>
+<p style="font-size:160%;">This is a paragraph.</p>
 ```
 # 空白
 &nbsp或中文全行的空白
@@ -55,4 +57,10 @@ font, and it preserves
 both      spaces and
 line breaks
 </pre>
+```
+# 置中
+```html
+<h1 style="text-align:center;">Centered Heading</h1>
+<h1 style="text-align:left;">left</h1>
+<h1 style="text-align:right;">right</h1>
 ```
