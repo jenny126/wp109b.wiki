@@ -26,8 +26,11 @@
 </html>
 ```
 #title
-```html
-<p title="I'm a tooltip">This is a paragraph.</p>
+```html&tooltip
+<h2 title="I'm a header">The title Attribute</h2>
+
+<p title="I'm a tooltip">Mouse over this paragraph, to display the title attribute as a tooltip.</p>
+
 ```
 游標放在內裩標題處會有附加框框
 eg:https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_title
