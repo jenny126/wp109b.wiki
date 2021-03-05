@@ -1,20 +1,21 @@
-# 超連結
+# nomal
+## 超連結
 ```html
 <a href="https://www.w3schools.com">Visit W3Schools</a>
 ```
-# 圖片
+## 圖片
 ```html
 <img src="img_girl.jpg">
 <img src="https://www.w3schools.com/images/img_girl.jpg"width="500" height="600".>
 ```
 第二種寫法使用超連結，並調整大小
-# style
+## style
 色碼(#000000)為兩個兩個一組(由左至右分別為R、G、B)，是以16進位的方式寫的
 ```html
 <p style="color:red;">This is a red paragraph.</p>
 ```
 *最好的方法是用css寫(之後會說)
-# 語言
+## 語言
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -23,7 +24,7 @@
 </body>
 </html>
 ```
-# title&tooltip
+## title&tooltip
 ```html
 <h2 title="I'm a header">The title Attribute</h2>
 
@@ -32,23 +33,24 @@
 ```
 游標放在內文或標題處會有附加框框
 eg:https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_title
-# 字體大小
+# 各種特別字體
+## 字體大小
 ```html
 <h1 style="font-size:60px;">Heading 1</h1>
 <h1 style="font-size:300%;">This is a heading</h1>
 <p style="font-size:160%;">This is a paragraph.</p>
 ```
-# 空白
+## 空白
 &nbsp或中文全行的空白
-# 分隔線
+## 分隔線
 ```html
 <hr/>
 ```
-# 強制換行
+## 強制換行
 ```html
 <br>
 ```
-# pre取消格式化
+## pre取消格式化
 ```html
 <pre>
 Text in a pre element
@@ -58,14 +60,14 @@ both      spaces and
 line breaks
 </pre>
 ```
-# 置中
+## 置中
 ```html
 <h1 style="text-align:center;">Centered Heading</h1>
 <h1 style="text-align:left;">left</h1>
 <h1 style="text-align:right;">right</h1>
 ```
 
-## 各種特別字體
+## 特別字體
 ```html
 <p><b>HTML</b>
             <strong>contains</strong>
@@ -80,7 +82,7 @@ line breaks
 ```
 https://www.w3schools.com/html/html_formatting.asp
 
-#引用
+## 引用
 ```html
 <p>Here is a quote from WWF's website:</p>
 <blockquote cite="http://www.worldwildlife.org/who/index.html">
@@ -91,16 +93,16 @@ WWF works in 100 countries and is supported by
 close to 5 million globally.
 ```
 
-# 短引號
+## 短引號
 ```html
 <p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>
 ```
 
-# 有底線的引用
+## 有底線的引用
 ```html
 <p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
 ```
-#地址(斜體)
+## 地址(斜體)
 ```html
 <address>
 Written by John Doe.<br>
@@ -110,22 +112,22 @@ Box 564, Disneyland<br>
 USA
 </address>
 ```
-#斜體的標題
+## 斜體的標題
 ```html
 <p><cite>The Scream</cite> by Edvard Munch. Painted in 1893.</p>
 ```
 
-# 反方向顯示文字
+## 反方向顯示文字
 ```html
 <bdo dir="rtl">This text will be written from right to left</bdo>
 ```
-# 附註
+## 附註
 ```html
 <!-- This is a comment -->
 <p>This is a paragraph.</p>
 ```
 
-# 外框顏色
+## 外框顏色
 ```html
 <h1 style="border:2px Tomato solid;">Hello World</h1>
 <h1 style="border:15px Violet solid;">Hello World</h1>
