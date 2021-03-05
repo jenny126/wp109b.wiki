@@ -25,8 +25,8 @@
 </body>
 </html>
 ```
-# title
-```html&tooltip
+# title&tooltip
+```html
 <h2 title="I'm a header">The title Attribute</h2>
 
 <p title="I'm a tooltip">Mouse over this paragraph, to display the title attribute as a tooltip.</p>
@@ -35,21 +35,21 @@
 游標放在內文或標題處會有附加框框
 eg:https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_title
 # 大小
-```
+```html
 <h1 style="font-size:60px;">Heading 1</h1>
 ```
 # 空白
 &nbsp或中文全行的空白
 # 分隔線
-```
+```html
 <hr/>
 ```
 # 強制換行
-```
+```html
 <br>
 ```
 # pre取消格式化
-```
+```html
 <pre>
 Text in a pre element
 is displayed in a fixed-width
