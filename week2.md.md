@@ -136,10 +136,14 @@ USA
 # CSS使用以大量變更格式
 https://www.w3schools.com/html/html_css.asp
 
-
-
-# CSS
+# CSS排版
 https://www.w3schools.com/css/css_boxmodel.asp
+# Html Link
+## target 
+### self(可以在該頁面中抵達連結的網址)
+```html
+<a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a> 
+```
 # 表格
 # 表單
 ```html
