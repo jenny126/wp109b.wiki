@@ -64,3 +64,6 @@ line breaks
 <h1 style="text-align:left;">left</h1>
 <h1 style="text-align:right;">right</h1>
 ```
+
+## 各種特別字體
+https://www.w3schools.com/html/html_formatting.asp
