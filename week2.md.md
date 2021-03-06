@@ -4,11 +4,24 @@
 <a href="https://www.w3schools.com">Visit W3Schools</a>
 ```
 ## 圖片
+### 放置圖片
 ```html
 <img src="img_girl.jpg">
-<img src="https://www.w3schools.com/images/img_girl.jpg"width="500" height="600".>
+<img src="https://www.w3schools.com/images/img_girl.jpg"width="500" height="600">
+<img src="https://www.w3schools.com/images/img_girl.jpg"style="width:500px;height:600px;>
 ```
 第二種寫法使用超連結，並調整大小
+第三種寫法第二種寫法好
+*個人覺得第三種的大小寫法和css較相似
+### 點擊圖片到達超連結
+```html
+<a href="default.asp">
+  <img src="smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;">
+</a>
+```
+### alt(萬一圖片跑不出來時的替代文字)
+## area
+https://www.w3schools.com/html/html_images_imagemap.asp
 ## style
 色碼(#000000)為兩個兩個一組(由左至右分別為R、G、B)，是以16進位的方式寫的
 ```html
