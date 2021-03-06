@@ -180,7 +180,17 @@ https://www.w3schools.com/css/css_boxmodel.asp
 * 上下兩種兩者相同(主要是了解cd..的用法)
 * 補充:https://www.itread01.com/p/632662.html
 * 主要是架網頁上為了便捷，因此相對路徑相當重要
-# 表格
+# 表格(table)<<用table 包住表格
+## html
+http://www.pcnet.idv.tw/pcnet/html/11.htm
+### 列
+```html
+<tr>            </tr>
+```
+### 欄
+<td>            </td>
+## css
+
 # 表單
 ```html
 <label for="fname">First name:</label><br>
