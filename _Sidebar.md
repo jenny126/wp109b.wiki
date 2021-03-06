@@ -1,7 +1,7 @@
 # 筆記
 * [第一周](week1.md)
 * [第二周](week2.md)
-** [第二周(git)](week2-2.md)
+* [第二周(git)](week2-2.md)
 * [第三周](week3.md)
 * [第四周](week4.md)
 * [第五周](week5.md)
