@@ -156,7 +156,17 @@ https://www.w3schools.com/css/css_boxmodel.asp
 ```html
 <a href="https://www.w3schools.com/" target="_top">Visit W3Schools!</a> 
 ```
+## 相對路徑
+```html
+<p><a href="/css/default.asp">CSS Tutorial</a></p>
+```
+```html
+<p><a href="/css/cd../default.asp">CSS Tutorial</a></p>
+```
+* cd..可以返回上一步
+* 上下兩種兩者相同(主要是了解cd..的用法)
 * 補充:https://www.itread01.com/p/632662.html
+* 主要是架網頁上為了便捷，因此相對路徑相當重要
 # 表格
 # 表單
 ```html
