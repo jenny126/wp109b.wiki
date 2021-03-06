@@ -190,7 +190,7 @@ http://www.pcnet.idv.tw/pcnet/html/11.htm
 ### 欄
 <td>            </td>
 ## css
- [eg](week2eg1.md)
+ * [eg](week2eg1.md)
 # 表單
 ```html
 <label for="fname">First name:</label><br>
