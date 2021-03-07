@@ -192,19 +192,19 @@ http://www.pcnet.idv.tw/pcnet/html/11.htm
 ## css
 ```html
 table {
-  font-family: arial, sans-serif; >>字體
-  border-collapse: collapse;  >>讓框線變成一條，而不是兩條
-  width: 100%;  >>寬度
+  font-family: arial, sans-serif; <!--字體
+  border-collapse: collapse;  <!--讓框線變成一條，而不是兩條
+  width: 100%;  <!--寬度
 }
 
 td, th {
-  border: 1px solid #dddddd;  >>線框  線的實虛(可見文字邊框處)  邊框顏色
-  text-align: left;  >>文字置左(預設置中)
-  padding: 8px;  >>表格格寬
+  border: 1px solid #dddddd;  <!--線框  線的實虛(可見文字邊框處)  邊框顏色
+  text-align: left;  <!--文字置左(預設置中)
+  padding: 8px;  <!--表格格寬
 }
 
-tr:nth-child(even) {  >>偶數列
-  background-color: #dddddd;  >>表格背景色
+tr:nth-child(even) {  <!--偶數列
+  background-color: #dddddd;  <!--表格背景色
 }
 ```
 # list
