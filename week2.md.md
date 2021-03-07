@@ -190,7 +190,7 @@ http://www.pcnet.idv.tw/pcnet/html/11.htm
 ### 欄
 <td>            </td>
 ## css
-```html
+```css
 table {
   font-family: arial, sans-serif; <!-- 字體 -->
   border-collapse: collapse;  <!-- 讓框線變成一條，而不是兩條 -->
