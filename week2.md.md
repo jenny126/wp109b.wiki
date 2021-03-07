@@ -301,6 +301,7 @@ tr:nth-child(even) {  <!-- 偶數列 -->
 ```
 ## Input Types
 https://www.w3schools.com/html/html_form_input_types.asp
+```html
 * <input type="button">  按鈕
 * <input type="checkbox"> 選擇框
 * <input type="color"> 顏色
@@ -323,6 +324,7 @@ https://www.w3schools.com/html/html_form_input_types.asp
 * <input type="time"> 時間
 * <input type="url"> 網址
 * <input type="week"> 星期
+```
 * 提醒窗
 ```html
 onclick="alert('Hello World!')"
