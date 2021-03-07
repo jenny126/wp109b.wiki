@@ -190,7 +190,7 @@ http://www.pcnet.idv.tw/pcnet/html/11.htm
 ### 欄
 <td>            </td>
 ## css
-```css
+```html
 table {
   font-family: arial, sans-serif; <!-- 字體 -->
   border-collapse: collapse;  <!-- 讓框線變成一條，而不是兩條 -->
@@ -221,7 +221,70 @@ tr:nth-child(even) {  <!-- 偶數列 -->
 <ol>                        </ol>
 ```
 *更詳細:http://www.pcnet.idv.tw/pcnet/html/06.htm
-# 表單
+# block
+## div 區塊元素
 ```html
-<label for="fname">First name:</label><br>
+<div>   </div>
+```
+## span 行內元素
+```html
+<span>  </span>
+```
+# 表單
+## 文字欄位
+```html
+<input type=text>
+```
+## 文字輸入方塊
+```html
+<textarea>
+</teatarea>
+```
+## 下拉式選項(select 內可以設定size 跟 name)
+### 單選
+```html
+<select>
+　 <option>A
+　 <option>B
+</select>
+```
+### 多選
+```html
+<select id="abc" name="ABC" multiple>
+　 <option>A
+　 <option>B
+　 <option>C
+　 <option>D
+</select>
+```
+## 多選核取方塊
+```html
+<input type=checkbox name=A> z
+<input type=checkbox name=A> x
+<input type=checkbox name=A> c
+```
+## 單選核取方塊
+```html
+<input type=radio name=B> a
+<input type=radio name=B> s
+<input type=radio name=B> d
+```
+## 按鈕
+### 執行(執行由 action 後所指定的 cgi 程式)
+```html
+<input type=submit>
+```
+### 取消(還原表單內的資料為內定值)
+```html	
+<input type=reset>
+```
+### 一般(使用者自行設計的按鈕)
+```html
+<input type=button>
+```
+## textarea(留言框)
+```html
+<textarea name="message" rows="10" cols="30">
+
+</textarea>
 ```
