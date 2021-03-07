@@ -288,3 +288,43 @@ tr:nth-child(even) {  <!-- 偶數列 -->
 
 </textarea>
 ```
+## datalist
+可選擇也可編輯的選項
+```html
+  <datalist id="browsers">
+    <option value="Internet Explorer">
+    <option value="Firefox">
+    <option value="Chrome">
+    <option value="Opera">
+    <option value="Safari">
+  </datalist>
+```
+## Input Types
+https://www.w3schools.com/html/html_form_input_types.asp
+* <input type="button">  按鈕
+* <input type="checkbox"> 選擇框
+* <input type="color"> 顏色
+* <input type="date"> 日期
+* <input type="datetime-local"> 日期時間
+* <input type="email"> 電子郵件
+* <input type="file"> 選檔案
+* <input type="hidden"> 不顯示
+* <input type="image"> 圖片
+* <input type="month"> 月份
+* <input type="number"> 數字
+* <input type="password"> 密碼(*******)
+* <input type="radio"> 多選一
+* <input type="range"> 選範圍
+* <input type="reset"> 重設
+* <input type="search"> 搜尋 
+* <input type="submit"> 送出
+* <input type="tel"> 電話
+* <input type="text"> 文字
+* <input type="time"> 時間
+* <input type="url"> 網址
+* <input type="week"> 星期
+* 提醒窗
+```html
+onclick="alert('Hello World!')"
+```
+eg:https://www.w3schools.com/html/tryit.asp?filename=tryhtml_elem_button
