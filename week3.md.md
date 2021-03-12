@@ -58,3 +58,4 @@ h1, h2, p {
 border:大小 solid(實線) tomato(番茄色)
 ### opacity: 不透明度
 * **[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_background_opacity2)**
+* **[border](https://www.w3schools.com/css/css_boxmodel.asp)
