@@ -27,3 +27,8 @@
 <p class="center">Red and center-aligned paragraph.</p> 
 ```
 **[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_class)**
+### 可一次套用多個class
+```html
+<p class="center large">This paragraph refers to two classes.</p>
+```
+**[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_element_class2)**
