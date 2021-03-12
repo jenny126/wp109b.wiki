@@ -17,6 +17,7 @@
     <p>nomal</p>
 </html>
 ```
+效果
 ![0301](https://github.com/jenny126/wp109b/blob/main/pic/0301.jpg)
 
 ## .>>class
