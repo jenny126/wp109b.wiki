@@ -192,6 +192,8 @@ http://www.pcnet.idv.tw/pcnet/html/11.htm
 <td>            </td>
 ```
 ## css
+### 邊框
+https://www.w3schools.com/css/css_border_width.asp
 ```html
 table {
   font-family: arial, sans-serif; <!-- 字體 -->
