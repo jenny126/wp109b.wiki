@@ -41,3 +41,10 @@
 }
 ```
 **[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_universal)
+### 一次多套用在多種字
+```html
+h1, h2, p {
+  text-align: center;
+  color: red;
+}
+```
