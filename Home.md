@@ -1,6 +1,6 @@
 # 我的網頁設計筆記
 
-* [第一周](week1.md)
+* [第一周(git)](week1.md)
 * [第二周Html](week2.md)
 * [第二周(git)](week2-2.md)
 * [第三周(CSS)](week3.md)
