@@ -32,3 +32,12 @@
 <p class="center large">This paragraph refers to two classes.</p>
 ```
 **[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_element_class2)**
+### 全格式套用
+使用*則可全格式套用
+```html
+* {
+  text-align: center;
+  color: blue;
+}
+```
+**[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_universal)
