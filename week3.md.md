@@ -1,4 +1,6 @@
+# 
 * [important](https://www.w3schools.com/css/css_selectors.asp)
+## #>>id(只套一次)
 ```html
 <style>
 #para1 {
@@ -10,3 +12,16 @@
 <p id="para1">Hello World!</p>
 <p>This paragraph is not affected by the style.</p>
 ```[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_id)
+
+## .>>class
+```html
+<style>
+.center {
+  text-align: center;
+  color: red;
+}
+</style>
+...
+<h1 class="center">Red and center-aligned heading</h1>
+<p class="center">Red and center-aligned paragraph.</p> 
+```[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_class)
