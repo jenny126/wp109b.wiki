@@ -48,3 +48,13 @@ h1, h2, p {
   color: red;
 }
 ```
+# 顏色
+## color 字體顏色
+## backgroundcolor 背景顏色
+## 邊框顏色 
+```html
+<h1 style="border:2px solid Tomato;">Hello World</h1>
+```
+border:大小 solid(實線) tomato(番茄色)
+### opacity: 不透明度
+* **[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_background_opacity2)**
