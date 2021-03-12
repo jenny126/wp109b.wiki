@@ -17,7 +17,7 @@
     <p>nomal</p>
 </html>
 ```
-**[view](../eg/week0301.md)**
+**[view](../../eg/week0301.md)**
 
 ## .>>class
 ```html
