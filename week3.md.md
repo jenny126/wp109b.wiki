@@ -17,7 +17,7 @@
     <p>nomal</p>
 </html>
 ```
-**[view](../../eg/week0301.md)**
+![0301](https://github.com/jenny126/wp109b/blob/main/pic/0301.jpg)
 
 ## .>>class
 ```html
