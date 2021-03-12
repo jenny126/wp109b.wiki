@@ -11,7 +11,8 @@
 ...
 <p id="para1">Hello World!</p>
 <p>This paragraph is not affected by the style.</p>
-```[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_id)
+```
+[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_id)
 
 ## .>>class
 ```html
@@ -24,4 +25,5 @@
 ...
 <h1 class="center">Red and center-aligned heading</h1>
 <p class="center">Red and center-aligned paragraph.</p> 
-```[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_class)
+```
+[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_class)
