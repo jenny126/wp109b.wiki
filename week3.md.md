@@ -22,12 +22,22 @@
 -------
 ## .>>class
 ```html
-<style>
-.center {
-  text-align: center;
-  color: red;
-}
-</style>
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .try{
+                text-align: left;
+                font-size: 90px;
+                color: fuchsia;
+            }
+        </style>
+    </head>
+    <p class="try">gruiogheruighileru</p>
+    <h1 class="try">keropwikrpweoi</h1>
+    <p>huiuihuihuuihuhu</p>
+    <h1>ijioiojigyuhj</h1>
+</html>
 ...
 <h1 class="center">Red and center-aligned heading</h1>
 <p class="center">Red and center-aligned paragraph.</p> 
