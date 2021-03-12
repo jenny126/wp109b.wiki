@@ -2,17 +2,22 @@
 * [important](https://www.w3schools.com/css/css_selectors.asp)
 ## #>>id(只套一次)
 ```html
-<style>
-#para1 {
-  text-align: center;
-  color: red;
-}
-</style>
-...
-<p id="para1">Hello World!</p>
-<p>This paragraph is not affected by the style.</p>
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #try{
+                text-align: center;
+                color: deeppink;
+                font-size:25px;
+            }
+        </style>
+    </head>
+    <p id="try">teruiosadjkfhsdkljfhsdlka</p>
+    <p>nomal</p>
+</html>
 ```
-**[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_id)**
+**[view](../eg/week0301.md)**
 
 ## .>>class
 ```html
