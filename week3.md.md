@@ -133,10 +133,10 @@
 
 # 顏色
 ## 邊框顏色
-[第二周](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
+[第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
+大小 solid(實線) tomato(番茄色)
 ## color 字體顏色
 ## backgroundcolor 背景顏色
-border:大小 solid(實線) tomato(番茄色)
+
 ### opacity: 不透明度
-* **[view](https://www.w3schools.com/css/tryit.asp?filename=trycss_background_opacity2)**
-* **[border](https://www.w3schools.com/css/css_boxmodel.asp)**
+在rgb和hsl後面加a，就能增加調整透明度的選項
