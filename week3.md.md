@@ -112,6 +112,25 @@
 </html>
 ```
 ![0305](https://github.com/jenny126/wp109b/blob/main/pic/0305.jpg)
+# 註解
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #try{
+                text-align: center;
+                color: deeppink;
+                font-size:25px;
+            }
+        </style>
+    </head>
+    <p id="try">teruiosadjkfhsdkljfhsdlka</p> <!--這個字是粉紅色的--> 
+    <p>nomal</p>
+    <h3>css的註解"/*  */"</h3>
+</html>
+```
+
 # 顏色
 ## color 字體顏色
 ## backgroundcolor 背景顏色
