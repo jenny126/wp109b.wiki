@@ -133,7 +133,7 @@
 
 # 顏色
 ## 邊框顏色
-[第二周](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2 )
+[第二周](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
 ## color 字體顏色
 ## backgroundcolor 背景顏色
 border:大小 solid(實線) tomato(番茄色)
