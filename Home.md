@@ -4,7 +4,7 @@
 * [第二周Html](week2.md)
 * [第二周(git)](week2-2.md)
 * [第三周(CSS)](week3.md)
-* [第四周](week4.md)
+* [第四周(CSS 02)](week4.md)
 * [第五周](week5.md)
 * [第六周](week6.md)
 * [第七周](week7.md)
