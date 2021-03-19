@@ -197,7 +197,7 @@
     </head>
 </html>
 ```
-0409
+![0409](https://github.com/jenny126/wp109b/blob/main/pic/0409.jpg)
 ### float: left 圖片在左邊 (跟文字一起)
 ```html
 <!DOCTYPE html>
@@ -216,7 +216,8 @@
     </head>
 </html>
 ```
-0410
+![0410](https://github.com/jenny126/wp109b/blob/main/pic/0410.jpg)
+
 ### No float 圖片不跟文字混在一起
 ```
 <!DOCTYPE html>
@@ -235,7 +236,7 @@
     </head>
 </html>
 ```
-0411
+![0411](https://github.com/jenny126/wp109b/blob/main/pic/0411.jpg)
 ### other
 ## clear
 # inline-block
