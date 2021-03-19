@@ -108,7 +108,7 @@
     </head>
 </html>
 ```
-0407
+![0405](https://github.com/jenny126/wp109b/blob/main/pic/0405.jpg)
 ## overflow: hidden
 ```html
 <!DOCTYPE html>
@@ -131,7 +131,7 @@
     </head>
 </html>
 ```
-0406
+![0406](https://github.com/jenny126/wp109b/blob/main/pic/0406.jpg)
 ## overflow: scroll
 ```html
 <!DOCTYPE html>
@@ -154,7 +154,7 @@
     </head>
 </html>
 ```
-0407
+![0407](https://github.com/jenny126/wp109b/blob/main/pic/0407.jpg)
 ## overflow: auto
 ```html
 <!DOCTYPE html>
@@ -177,7 +177,7 @@
     </head>
 </html>
 ```
-0408
+![0408](https://github.com/jenny126/wp109b/blob/main/pic/0408.jpg)
 # float
 ### float: right 圖片在右邊(跟文字一起)
 ### float: left 圖片在左邊 (跟文字一起)
