@@ -62,6 +62,7 @@
     </head>
 </html>
 ```
+![0403](https://github.com/jenny126/wp109b/blob/main/pic/0403.jpg)
 ## ~ (div後都套用格式)
 ```html
 <!DOCTYPE html>
@@ -83,6 +84,7 @@
     </head>
 </html>
 ```
+![0404](https://github.com/jenny126/wp109b/blob/main/pic/0404.jpg)
 # overflow
 ## overflow: scroll
 ## overflow: auto
