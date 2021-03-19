@@ -1,6 +1,6 @@
 # 筆記
 #### [第一周](week1.md)
-* 00
+* [combinators](https://github.com/jenny126/wp109b/wiki/week4.md#combinators)
 #### [第二周](week2.md)
 * 00
 * 01
