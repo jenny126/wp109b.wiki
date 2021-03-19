@@ -180,8 +180,62 @@
 ![0408](https://github.com/jenny126/wp109b/blob/main/pic/0408.jpg)
 # float
 ### float: right 圖片在右邊(跟文字一起)
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            img{
+                float: right;
+            }
+        </style>
+        <p>
+            this is my code
+            <img src="https://github.com/jenny126/wp109b/blob/main/pic/egpic.jpg?raw=true"width:auto;height:auto;>
+            this is my code
+            </p>
+    </head>
+</html>
+```
+0409
 ### float: left 圖片在左邊 (跟文字一起)
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            img{
+                float: left;
+            }
+        </style>
+        <p>
+            this is my code
+            <img src="https://github.com/jenny126/wp109b/blob/main/pic/egpic.jpg?raw=true"width:auto;height:auto;>
+            this is my code
+            </p>
+    </head>
+</html>
+```
+0410
 ### No float 圖片不跟文字混在一起
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            img{
+                float: none;
+            }
+        </style>
+        <p>
+            this is my code
+            <img src="https://github.com/jenny126/wp109b/blob/main/pic/egpic.jpg?raw=true"width:auto;height:auto;>
+            this is my code
+            </p>
+    </head>
+</html>
+```
+0411
 ### other
 ## clear
 # inline-block
