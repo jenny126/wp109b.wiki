@@ -86,8 +86,98 @@
 ```
 ![0404](https://github.com/jenny126/wp109b/blob/main/pic/0404.jpg)
 # overflow
+## overflow: visible
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div
+            {
+                background-color: cornflowerblue;
+                width: 100px;
+                height: 200px;
+            border: 15px dotted blueviolet;
+            overflow: visible;
+            }
+        </style>
+        <div>
+        <p>
+            阳光彩虹小白马</p>
+        </div>
+    </head>
+</html>
+```
+0407
+## overflow: hidden
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div
+            {
+                background-color: cornflowerblue;
+                width: 100px;
+                height: 200px;
+            border: 15px dotted blueviolet;
+            overflow: hidden;
+            }
+        </style>
+        <div>
+        <p>
+            阳光彩虹小白马</p>
+        </div>
+    </head>
+</html>
+```
+0406
 ## overflow: scroll
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div
+            {
+                background-color: cornflowerblue;
+                width: 100px;
+                height: 200px;
+            border: 15px dotted blueviolet;
+            overflow: scroll;
+            }
+        </style>
+        <div>
+        <p>
+            阳光彩虹小白马</p>
+        </div>
+    </head>
+</html>
+```
+0407
 ## overflow: auto
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div
+            {
+                background-color: cornflowerblue;
+                width: 100px;
+                height: 200px;
+            border: 15px dotted blueviolet;
+            overflow: auto;
+            }
+        </style>
+        <div>
+        <p>
+            阳光彩虹小白马</p>
+        </div>
+    </head>
+</html>
+```
+0408
 # float
 ### float: right 圖片在右邊(跟文字一起)
 ### float: left 圖片在左邊 (跟文字一起)
