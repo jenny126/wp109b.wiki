@@ -237,7 +237,6 @@
 </html>
 ```
 ![0411](https://github.com/jenny126/wp109b/blob/main/pic/0411.jpg)
-### other
 ## clear
 # inline-block
 ## block
