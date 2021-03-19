@@ -14,5 +14,3 @@
 #### [第八周](week8.md)
 #### [第九周](week9.md)
 #### [第十周](week10.md)
-
-+ [Markdown](https://github.com/jenny126/wp109b/blob/main/note/Markdown%20teach.md)
