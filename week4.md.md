@@ -1,3 +1,48 @@
+# Combinators
+## space 
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div p {
+                color: cornflowerblue;
+            }
+        </style>
+        <p>156166</p>
+        <div>
+            <p>00000</p>
+            <section><p>123123</p></section>
+        </div>
+        <p>null</p>
+    </head>
+</html>
+```
+![0401](https://github.com/jenny126/wp109b/blob/main/pic/0401.jpg)
+## > (<section></section>中的文字不套用格式)
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div >p {
+                color: cornflowerblue;
+            }
+        </style>
+        <p>156166</p>
+        <div>
+            <p>00000</p>
+            <section><p>123123</p></section>
+            <p>21221211212121</p>
+        </div>
+        <p>null</p>
+        <P>kfpokvvpfodkkvpod</P>
+    </head>
+</html>
+```
+![0402](https://github.com/jenny126/wp109b/blob/main/pic/0402.jpg)
+## + (div下一行套用格式)
+## ~ (div後都套用格式)
 # overflow
 ## overflow: scroll
 ## overflow: auto
@@ -13,3 +58,4 @@
 ## inline-block
 # Pseudo-classes(兩個冒號)
 # Pseudo-elements(一個冒號)
+# Opacity / Transparency
