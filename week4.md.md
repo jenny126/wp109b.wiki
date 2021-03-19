@@ -19,7 +19,7 @@
 </html>
 ```
 ![0401](https://github.com/jenny126/wp109b/blob/main/pic/0401.jpg)
-## > (<section></section>中的文字不套用格式)
+## > (section中的文字不套用格式)
 ```html
 <!DOCTYPE html>
 <html>
