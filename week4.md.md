@@ -42,7 +42,47 @@
 ```
 ![0402](https://github.com/jenny126/wp109b/blob/main/pic/0402.jpg)
 ## + (div下一行套用格式)
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div +p {
+                color: cornflowerblue;
+            }
+        </style>
+        <p>156166</p>
+        <div>
+            <p>00000</p>
+            <section><p>123123</p></section>
+            <p>21221211212121</p>
+        </div>
+        <p>null</p>
+        <P>kfpokvvpfodkkvpod</P>
+    </head>
+</html>
+```
 ## ~ (div後都套用格式)
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div ~p {
+                color: cornflowerblue;
+            }
+        </style>
+        <p>156166</p>
+        <div>
+            <p>00000</p>
+            <section><p>123123</p></section>
+            <p>21221211212121</p>
+        </div>
+        <p>null</p>
+        <P>kfpokvvpfodkkvpod</P>
+    </head>
+</html>
+```
 # overflow
 ## overflow: scroll
 ## overflow: auto
