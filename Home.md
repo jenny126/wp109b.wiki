@@ -8,7 +8,7 @@
 * [combinators](https://github.com/jenny126/wp109b/wiki/week4.md#combinators)
 * [overflow](https://github.com/jenny126/wp109b/wiki/week4.md#overflow)
 * [float](https://github.com/jenny126/wp109b/wiki/week4.md#float)
-#### [第五周](week5.md)
+#### [第五周 JS](week5.md)
 #### [第六周](week6.md)
 #### [第七周](week7.md)
 #### [第八周](week8.md)
