@@ -6,3 +6,10 @@
 ```js
 <script> and </script>
 ```
+## <head>
+## <body>
+.
+.
+.
+# output
+# Statements
