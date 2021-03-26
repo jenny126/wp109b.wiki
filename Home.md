@@ -10,7 +10,7 @@
 * [float](https://github.com/jenny126/wp109b/wiki/week4.md#float)
 #### [第五周 JS](week5.md)
 * [開發者工具](https://github.com/jenny126/wp109b/wiki/week5.md#%E9%96%8B%E7%99%BC%E8%80%85%E5%B7%A5%E5%85%B7)
-* [用法]()
+* [用法](https://github.com/jenny126/wp109b/wiki/week5.md#%E7%94%A8%E6%B3%95)
 #### [第六周](week6.md)
 #### [第七周](week7.md)
 #### [第八周](week8.md)
