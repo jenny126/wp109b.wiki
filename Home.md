@@ -4,7 +4,7 @@
 * [push](https://github.com/jenny126/wp109b/wiki/week1.md#git-push-%E6%AD%A5%E9%A9%9F)
 #### [第二周 Html](week2.md)
 #### [第二周 git](week2-2.md)
-#### [第三周 CSS](week3.md)
+#### [第三周 CSS 01](week3.md)
 #### [第四周 CSS 02](week4.md)
 * [combinators](https://github.com/jenny126/wp109b/wiki/week4.md#combinators)
 * [overflow](https://github.com/jenny126/wp109b/wiki/week4.md#overflow)
