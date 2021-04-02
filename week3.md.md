@@ -1,6 +1,8 @@
-# 
-* [important](https://www.w3schools.com/css/css_selectors.asp)
-## #>>id(只套一次)
+# CSS Introduction
+CSS = Cascading Style Sheets(階層式樣式表)
+# Selectors 選擇器
+## id(只套一次)
+* 用#來召喚
 ```html
 <!DOCTYPE html>
 <html>
