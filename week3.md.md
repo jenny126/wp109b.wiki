@@ -21,7 +21,7 @@ CSS = Cascading Style Sheets(階層式樣式表)
 ```
 效果
 ![0301](https://github.com/jenny126/wp109b/blob/main/pic/0301.jpg)
--------
+***
 ## .>>class
 ```html
 <!DOCTYPE html>
