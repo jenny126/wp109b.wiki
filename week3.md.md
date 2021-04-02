@@ -2,7 +2,7 @@
 CSS = Cascading Style Sheets(階層式樣式表)
 # Selectors 選擇器
 ## id(只套一次)
-* 用#來召喚
+* 先用#來命名，再用id來召喚
 ```html
 <!DOCTYPE html>
 <html>
