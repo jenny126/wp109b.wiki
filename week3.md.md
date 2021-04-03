@@ -112,7 +112,7 @@ CSS = Cascading Style Sheets(階層式樣式表)
 </html>
 ```
 ![0305](https://github.com/jenny126/wp109b/blob/main/pic/0305.jpg)
-# 註解
+# 註解 (0306)
 ```html
 <!DOCTYPE html>
 <html>
@@ -131,7 +131,7 @@ CSS = Cascading Style Sheets(階層式樣式表)
 </html>
 ```
 # How to put css in your web
-## 外部樣式表
+## 外部樣式表(0307)
 ```html
 <!DOCTYPE html>
 <html>
@@ -143,6 +143,15 @@ CSS = Cascading Style Sheets(階層式樣式表)
 </html>
 ```
 <link>的屬性rel="stylesheet"告訴瀏覽器引入的資源是一個CSS樣式檔；href="style.css"告訴瀏覽器資源位址在同個檔案目錄的style.css。
+### Internal CSS 內部樣式表
+* 內部樣式在HTML頁面的<head>部分內的<style>元素內定義：
+### Inline CSS
+ex 
+```
+<h1 style="color:red;text-align:center;">This is a heading</h1>
+<p style="color:blue;">This is a paragraph</p>
+```
+
 # 顏色
 ## 邊框顏色
 [第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
