@@ -130,7 +130,19 @@ CSS = Cascading Style Sheets(階層式樣式表)
     <h3>css的註解"/*  */"</h3>
 </html>
 ```
-
+# How to put css in your web
+## 外部樣式表
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+</body>
+</html>
+```
+<link>的屬性rel="stylesheet"告訴瀏覽器引入的資源是一個CSS樣式檔；href="style.css"告訴瀏覽器資源位址在同個檔案目錄的style.css。
 # 顏色
 ## 邊框顏色
 [第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
