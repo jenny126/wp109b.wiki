@@ -22,7 +22,8 @@ CSS = Cascading Style Sheets(階層式樣式表)
 效果
 ![0301](https://github.com/jenny126/wp109b/blob/main/pic/0301.jpg)
 ***
-## .>>class
+## class
+*用.來命名，用class來召喚
 ```html
 <!DOCTYPE html>
 <html>
@@ -40,9 +41,6 @@ CSS = Cascading Style Sheets(階層式樣式表)
     <p>huiuihuihuuihuhu</p>
     <h1>ijioiojigyuhj</h1>
 </html>
-...
-<h1 class="center">Red and center-aligned heading</h1>
-<p class="center">Red and center-aligned paragraph.</p> 
 ```
 ![0302](https://github.com/jenny126/wp109b/blob/main/pic/0302.jpg)
 ### 可一次套用多個class
