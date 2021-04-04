@@ -112,7 +112,7 @@ CSS = Cascading Style Sheets(階層式樣式表)
 </html>
 ```
 ![0305](https://github.com/jenny126/wp109b/blob/main/pic/0305.jpg)
-# 註解 (0306)
+# 註解 Comment(0306)
 ```html
 <!DOCTYPE html>
 <html>
