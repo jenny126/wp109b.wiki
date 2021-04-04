@@ -142,9 +142,10 @@ CSS = Cascading Style Sheets(階層式樣式表)
 </body>
 </html>
 ```
-<link>的屬性rel="stylesheet"告訴瀏覽器引入的資源是一個CSS樣式檔；href="style.css"告訴瀏覽器資源位址在同個檔案目錄的style.css。
+link的屬性rel="stylesheet"告訴瀏覽器引入的資源是一個CSS樣式檔；href="style.css"告訴瀏覽器資源位址在同個檔案目錄的style.css。
+
 ### Internal CSS 內部樣式表
-* 內部樣式在HTML頁面的<head>部分內的<style>元素內定義：
+* 內部樣式在HTML頁面的<head>部分內的<style>元素內定義
 
 ### Inline CSS
 ex 
