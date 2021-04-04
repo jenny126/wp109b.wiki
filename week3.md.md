@@ -155,7 +155,38 @@ ex
 <p style="color:blue;">This is a paragraph</p>
 ```
 
-# 顏色
+# 顏色 color
+## Background Color
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+        </style>
+    </head>
+    <body>
+        <h1 style="background-color:rgba(30, 143, 255, 0.726);">Hello World</h1>
+        <p style="background-color:rgb(160, 255, 71);">Hello World...</p>
+    </body>
+</html>
+```
+0308
+## Text Color
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+        </style>
+    </head>
+    <body>
+        <h1 style="color:rgba(30, 143, 255, 0.863);">Hello World</h1>
+        <p style="color:rgb(71, 255, 209);">Hello World...</p>
+    </body>
+</html>
+```
+0309
+## Border Color
 ## 邊框顏色
 [第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
 大小 solid(實線) tomato(番茄色)
