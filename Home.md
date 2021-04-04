@@ -10,7 +10,7 @@
 * [註解 Comment](https://github.com/jenny126/wp109b/wiki/week3.md#%E8%A8%BB%E8%A7%A3-comment0306)
 * [How to put css in your web](https://github.com/jenny126/wp109b/wiki/week3.md#how-to-put-css-in-your-web)
 
-#### [第四周 CSS 0](week4.md)
+#### [第四周 CSS 2](week4.md)
 * [combinators](https://github.com/jenny126/wp109b/wiki/week4.md#combinators)
 * [overflow](https://github.com/jenny126/wp109b/wiki/week4.md#overflow)
 * [float](https://github.com/jenny126/wp109b/wiki/week4.md#float)
