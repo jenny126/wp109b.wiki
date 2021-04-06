@@ -339,3 +339,36 @@ text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，�
 0312
 # [Icon](https://www.w3schools.com/css/css_icons.asp)
 # Links
+* a:link - 超連結格式
+* a:visited - 被訪問過的超連結格式
+* a:hover - 滑鼠移到超連結上的格式
+* a:active - 點下去時的超連結格式
+# Lists
+* list-style-type: circle; 圓
+* list-style-type: square; 方
+* list-style-type: upper-roman; 羅馬數字
+* list-style-type: lower-alpha; 小寫字母
+* list-style-image: url('xxx.jpg'); 圖片
+# Tables 表格
+```html
+border: 2px solid black;
+```
+邊界粗細 虛線實線 邊線顏色
+```html
+  border-collapse: collapse;
+```
+[因為我討厭表格，所以等到需要的時候再看](https://www.w3schools.com/css/css_table.asp)
+上面的code是為了讓原先預設的兩條邊線變成一條邊線
+# display
+Display: none; 不顯示
+display: inline; 一個接一個顯示
+[display: block;](https://www.w3schools.com/css/tryit.asp?filename=trycss_display_block)
+# width and max-width
+max-width and margin: auto; 自動調整最大邊距和寬度
+# [position](https://www.w3schools.com/css/css_positioning.asp) 
+使用心得:sticky很實用
+# Overflow
+* visible- 默認。溢出不會被裁剪
+* hidden -溢出被裁剪，其餘內容將不可見
+* scroll -溢出的部分無法直接觀看，要使用滾動條以查看其餘內容
+* auto-與scroll相似，但僅在必要時添加滾動條
