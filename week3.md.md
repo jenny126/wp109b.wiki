@@ -186,21 +186,7 @@ ex
 </html>
 ```
 0309
-## Border Color 邊框顏色
-[第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
-大小 solid(實線) tomato(番茄色)
-1. dotted >點
-2. dashed >虛線
-3. solid >實線
-4. double >雙線
-5. groove >立體
-6. ridge >立體
-7. inset >立體
-8. outset >立體
-9. none >沒有邊線
-10. hidden >沒有邊線
-11. mix >混合
-### opacity: 不透明度
+## opacity: 不透明度
 在rgb和hsl後面加a，就能增加調整透明度的選項
 # Backgrounds
 * background-color >顏色
@@ -215,7 +201,7 @@ ex
 用rgba或hsla，啟用時只有背景顏色會變透明
 ## Background Image
 * 指定要用作元素背景的圖像。默認情況下，將重複圖像，以使其覆蓋整個元素。
-* 還可以為特定元素設置背景圖像，例如<p>元素
+* 還可以為特定元素設置背景圖像，例如p元素
 ## Background Repeat
 * background-repeat: repeat-x; >水平重複圖像
 * background-repeat: repeat-y; >重直重複圖像
@@ -230,4 +216,22 @@ Content - 框的內容，其中顯示文本和圖像
 Padding - 清除內容周圍的區域。填充是透明的
 Border - 圍繞填充和內容的邊框
 Margin - 清除邊界外的區域。邊距是透明的
-### 
+# Border
+[第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
+1. dotted >點
+2. dashed >虛線(長條的點)
+3. solid >實線
+4. double >雙線
+5. groove >立體
+6. ridge >立體
+7. inset >立體
+8. outset >立體
+9. none >沒有邊線
+10. hidden >沒有邊線
+11. mix >混合
+## Border Sides
+可設定不同邊界的格式
+1. border-top-style: 
+2. border-right-style: 
+3. border-bottom-style: 
+4. border-left-style: 
