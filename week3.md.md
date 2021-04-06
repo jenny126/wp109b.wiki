@@ -186,13 +186,47 @@ ex
 </html>
 ```
 0309
-## Border Color
-## 邊框顏色
+## Border Color 邊框顏色
 [第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
 大小 solid(實線) tomato(番茄色)
-## color 字體顏色
-## backgroundcolor 背景顏色
-
+1. dotted >點
+2. dashed >虛線
+3. solid >實線
+4. double >雙線
+5. groove >立體
+6. ridge >立體
+7. inset >立體
+8. outset >立體
+9. none >沒有邊線
+10. hidden >沒有邊線
+11. mix >混合
 ### opacity: 不透明度
 在rgb和hsl後面加a，就能增加調整透明度的選項
-1.01.49
+# Backgrounds
+* background-color >顏色
+* background-image >圖片
+* background-repeat >重複
+* background-attachment >背景圖片的位置是否要固定在 viewport（視圖）上
+* background-position >為每一個圖片設定初始位置
+## background-color
+### Opacity / Transparency
+自己有一個Opacity屬性，啟用時連文字都會一起透明
+### Transparency 
+用rgba或hsla，啟用時只有背景顏色會變透明
+## Background Image
+* 指定要用作元素背景的圖像。默認情況下，將重複圖像，以使其覆蓋整個元素。
+* 還可以為特定元素設置背景圖像，例如<p>元素
+## Background Repeat
+* background-repeat: repeat-x; >水平重複圖像
+* background-repeat: repeat-y; >重直重複圖像
+* background-repeat: no-repeat; >圖像不重複
+[background-position補充](https://developer.mozilla.org/zh-CN/docs/Web/CSS/background-position)
+## Background Attachment 定背景圖像是應該滾動還是固定的
+[background-attachment 補充](https://developer.mozilla.org/zh-TW/docs/Web/CSS/background-attachment)
+# Box Model
+0310
+Content - 框的內容，其中顯示文本和圖像
+Padding - 清除內容周圍的區域。填充是透明的
+Border - 圍繞填充和內容的邊框
+Margin - 清除邊界外的區域。邊距是透明的
+### 
