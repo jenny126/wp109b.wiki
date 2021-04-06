@@ -359,9 +359,9 @@ border: 2px solid black;
 [因為我討厭表格，所以等到需要的時候再看](https://www.w3schools.com/css/css_table.asp)
 上面的code是為了讓原先預設的兩條邊線變成一條邊線
 # display
-Display: none; 不顯示
-display: inline; 一個接一個顯示
-[display: block;](https://www.w3schools.com/css/tryit.asp?filename=trycss_display_block)
+* Display: none; 不顯示
+* display: inline; 一個接一個顯示
+* [display: block;](https://www.w3schools.com/css/tryit.asp?filename=trycss_display_block)
 # width and max-width
 max-width and margin: auto; 自動調整最大邊距和寬度
 # [position](https://www.w3schools.com/css/css_positioning.asp) 
