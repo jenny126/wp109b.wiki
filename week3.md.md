@@ -304,3 +304,38 @@ text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，�
 * vertical-align: top;
 * vertical-align: middle;
 * vertical-align: bottom;
+# Text
+## Text Decoration 文字底線
+* text-decoration: overline; 上底線
+* text-decoration: line-through; 刪除線(中底線)
+* text-decoration: underline; 下底線
+## Text Transformation
+* text-transform: uppercase; 全大寫
+* text-transform: lowercase; 全小寫
+* text-transform: capitalize; 各單字第一個字母大寫
+## Text Spacing 
+* text-indent 段落的最前方空白
+* letter-spacing 字母之間的空白
+* line-height 行距
+* word-spacing 單字之間的距離
+* white-space: nowrap; 禁用換行
+## Text Shadow 文字陰影
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            p {
+                text-shadow: 2px 2px 5px red;
+                }
+        </style>
+    </head>
+    <body>
+        <p>2px 2px 5px red;</p>
+        <p>水平陰影 重直陰影 模糊 顏色</p>
+    </body>
+</html>
+```
+0312
+# [Icon](https://www.w3schools.com/css/css_icons.asp)
+# Links
