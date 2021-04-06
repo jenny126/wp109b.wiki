@@ -212,10 +212,10 @@ ex
 [background-attachment 補充](https://developer.mozilla.org/zh-TW/docs/Web/CSS/background-attachment)
 # Box Model
 ![0310](https://github.com/jenny126/wp109b/blob/main/pic/0310.jpg?raw=true)
-Content - 框的內容，其中顯示文本和圖像
-Padding - 清除內容周圍的區域。填充是透明的
-Border - 圍繞填充和內容的邊框
-Margin - 清除邊界外的區域。邊距是透明的
+* Content - 框的內容，其中顯示文本和圖像
+* Padding - 清除內容周圍的區域。填充是透明的
+* Border - 圍繞填充和內容的邊框
+* Margin - 清除邊界外的區域。邊距是透明的
 # Border
 [第二周中提到的邊框顏色](https://github.com/jenny126/wp109b/wiki/week2.md#%E5%A4%96%E6%A1%86%E9%A1%8F%E8%89%B2)
 1. dotted >點
@@ -272,10 +272,10 @@ important:允許使用負值
 * hidden - Defines a hidden outline
 # Text
 ## Text Alignment
-text-align: center; 置中
-text-align: left; 置左
-text-align: right; 置右
-text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，並且左右邊距是直的
+* text-align: center; 置中
+* text-align: left; 置左
+* text-align: right; 置右
+* text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，並且左右邊距是直的
 ### Text Direction
 ```html
   direction: rtl;
