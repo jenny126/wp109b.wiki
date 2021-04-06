@@ -231,7 +231,76 @@ Margin - 清除邊界外的區域。邊距是透明的
 11. mix >混合
 ## Border Sides
 可設定不同邊界的格式
-1. border-top-style: 
-2. border-right-style: 
-3. border-bottom-style: 
-4. border-left-style: 
+* border-top-style: 
+* border-right-style: 
+* border-bottom-style: 
+* border-left-style: 
+# Margins
+* margin-top
+* margin-right
+* margin-bottom
+* margin-left
+***
+* auto - 瀏覽器自動計算邊距
+* length - 利用長度來定義邊距 ex.px, pt, cm, etc.
+* % - 利用百分比來定義邊距
+* inherit - 利用負元素來繼承邊距
+important:允許使用負值
+## Margin Collapse
+上下編劇若一個為20，一個為50。則中間件個匯市50，而非70，此種反應只出現在上下Margin
+# Padding
+* padding-top
+* padding-right
+* padding-bottom
+* padding-left
+# Outline
+* outline-style
+* outline-color
+* outline-width
+* outline-offset
+* outline
+## Outline Style
+* dotted - Defines a dotted outline 虛線
+* dashed - Defines a dashed outline 長虛線
+* solid - Defines a solid outline 實線
+* double - Defines a double outline 雙線
+* groove - Defines a 3D grooved outline 立體1
+* ridge - Defines a 3D ridged outline 立體2
+* inset - Defines a 3D inset outline 立體3 
+* outset - Defines a 3D outset outline 立體4
+* none - Defines no outline 
+* hidden - Defines a hidden outline
+# Text
+## Text Alignment
+text-align: center; 置中
+text-align: left; 置左
+text-align: right; 置右
+text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，並且左右邊距是直的
+### Text Direction
+```html
+  direction: rtl;
+  unicode-bidi: bidi-override;
+```
+同時用這兩行code可以讓文字左右相反
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            p.t{  
+                direction: rtl;
+                unicode-bidi: bidi-override;}
+        </style>
+    </head>
+    <body>
+        <p>正常 nomal</p>
+        <p class="t">由右至左right to left</p>
+    </body>
+</html>
+```
+0311
+### Vertical Alignment
+ 設置元素的垂直對齊方式  eg:圖像對齊方式
+* vertical-align: top;
+* vertical-align: middle;
+* vertical-align: bottom;
