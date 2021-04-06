@@ -9,7 +9,10 @@
 * [Selectors 選擇器](https://github.com/jenny126/wp109b/wiki/week3.md#selectors-%E9%81%B8%E6%93%87%E5%99%A8)
 * [註解 Comment](https://github.com/jenny126/wp109b/wiki/week3.md#%E8%A8%BB%E8%A7%A3-comment0306)
 * [How to put css in your web](https://github.com/jenny126/wp109b/wiki/week3.md#how-to-put-css-in-your-web)
-
+* [顏色 color](https://github.com/jenny126/wp109b/wiki/week3.md#%E9%A1%8F%E8%89%B2-color)
+* [Backgrounds](https://github.com/jenny126/wp109b/wiki/week3.md#backgrounds)
+* [Box Model](https://github.com/jenny126/wp109b/wiki/week3.md#box-model)
+* [Border](https://github.com/jenny126/wp109b/wiki/week3.md#border)
 #### [第四周 CSS 2](week4.md)
 * [combinators](https://github.com/jenny126/wp109b/wiki/week4.md#combinators)
 * [overflow](https://github.com/jenny126/wp109b/wiki/week4.md#overflow)
