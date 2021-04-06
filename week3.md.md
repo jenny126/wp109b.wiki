@@ -304,7 +304,6 @@ text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，�
 * vertical-align: top;
 * vertical-align: middle;
 * vertical-align: bottom;
-# Text
 ## Text Decoration 文字底線
 * text-decoration: overline; 上底線
 * text-decoration: line-through; 刪除線(中底線)
