@@ -170,7 +170,7 @@ ex
     </body>
 </html>
 ```
-0308
+![0308](https://github.com/jenny126/wp109b/blob/main/pic/0308.jpg?raw=true)
 ## Text Color
 ```
 <!DOCTYPE html>
@@ -185,7 +185,7 @@ ex
     </body>
 </html>
 ```
-0309
+![0309](https://github.com/jenny126/wp109b/blob/main/pic/0309.jpg?raw=true)
 ## opacity: 不透明度
 在rgb和hsl後面加a，就能增加調整透明度的選項
 # Backgrounds
@@ -211,7 +211,7 @@ ex
 ## Background Attachment 定背景圖像是應該滾動還是固定的
 [background-attachment 補充](https://developer.mozilla.org/zh-TW/docs/Web/CSS/background-attachment)
 # Box Model
-0310
+![0310](https://github.com/jenny126/wp109b/blob/main/pic/0310.jpg?raw=true)
 Content - 框的內容，其中顯示文本和圖像
 Padding - 清除內容周圍的區域。填充是透明的
 Border - 圍繞填充和內容的邊框
@@ -298,7 +298,7 @@ text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，�
     </body>
 </html>
 ```
-0311
+![0311](https://github.com/jenny126/wp109b/blob/main/pic/0311.jpg?raw=true)
 ### Vertical Alignment
  設置元素的垂直對齊方式  eg:圖像對齊方式
 * vertical-align: top;
@@ -335,7 +335,7 @@ text-align: justify; 拉伸每條線，以使每條線具有相等的寬度，�
     </body>
 </html>
 ```
-0312
+![0312](https://github.com/jenny126/wp109b/blob/main/pic/0312.jpg?raw=true)
 # [Icon](https://www.w3schools.com/css/css_icons.asp)
 # Links
 * a:link - 超連結格式
