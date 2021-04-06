@@ -220,7 +220,8 @@ ex
 * background-repeat: repeat-x; >水平重複圖像
 * background-repeat: repeat-y; >重直重複圖像
 * background-repeat: no-repeat; >圖像不重複
-[background-position補充](https://developer.mozilla.org/zh-CN/docs/Web/CSS/background-position)
+
+ [background-position補充](https://developer.mozilla.org/zh-CN/docs/Web/CSS/background-position)
 ## Background Attachment 定背景圖像是應該滾動還是固定的
 [background-attachment 補充](https://developer.mozilla.org/zh-TW/docs/Web/CSS/background-attachment)
 # Box Model
