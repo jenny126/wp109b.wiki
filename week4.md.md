@@ -238,6 +238,13 @@
 ```
 ![0411](https://github.com/jenny126/wp109b/blob/main/pic/0411.jpg)
 ## clear
+* clear: left; 左邊必須淨空
+* clear: right; 右邊必須淨空
+### The clearfix Hack
+```html
+  overflow: auto;
+```
+添加overflow使物件不會溢出範圍
 # inline-block
 ## block
 ## inline
