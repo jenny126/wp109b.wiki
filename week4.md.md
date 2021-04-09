@@ -307,3 +307,22 @@ ex. hover(將滑鼠移動到範圍內)  a.highlight:hover  or  div:hover
 * [Horizontal Navigation Bar fixed](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_horizontal_black_fixed)
 * [Horizontal Navigation Bar sticky](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_sticky)
 * [Horizontal Navigation Bar dropdown navbar 下拉式選單](https://www.w3schools.com/css/tryit.asp?filename=trycss_dropdown_navbar)
+# [Image Gallery 圖片牆<防放置圖片，視窗大小更改時跟著移動](https://www.w3schools.com/css/tryit.asp?filename=trycss_image_gallery_responsive)
+# Attribute Selectors
+* [應用a](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_attribute_value2)
+* [應用b](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_attribute_hyphen)
+* [important:屬性選擇器的區別](https://www.runoob.com/note/34568) *  
+此類用法很像if的用法，利用替物件命名的class作為搜索關鍵字，利用關鍵字來替物件套用格式
+# [Website Layout](https://www.w3schools.com/css/css_website_layout.asp)
+* [eg](https://www.w3schools.com/css/tryit.asp?filename=trycss_website_layout_grid)
+# Rounded Corners
+```html
+border-radius: xxpx;
+```
+利用此讓矩形得直角變得有弧度
+```html
+border-radius: 15px 50px 30px 5px;
+```
+輸入多於一種的值，讓不同直角產生不同弧線
+# [Transitions](https://www.w3schools.com/css/tryit.asp?filename=trycss3_transition5)
+很帥的東西，一個延遲伸長(?)的部分，雖然很帥但我應該暫時不會用
