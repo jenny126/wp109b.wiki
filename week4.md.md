@@ -307,7 +307,7 @@ ex. hover(將滑鼠移動到範圍內)  a.highlight:hover  or  div:hover
 * [Horizontal Navigation Bar fixed](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_horizontal_black_fixed)
 * [Horizontal Navigation Bar sticky](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_sticky)
 * [Horizontal Navigation Bar dropdown navbar 下拉式選單](https://www.w3schools.com/css/tryit.asp?filename=trycss_dropdown_navbar)
-# [Image Gallery 圖片牆<防放置圖片，視窗大小更改時跟著移動](https://www.w3schools.com/css/tryit.asp?filename=trycss_image_gallery_responsive)
+# [Image Gallery 圖片牆<放置圖片，視窗大小更改時跟著移動](https://www.w3schools.com/css/tryit.asp?filename=trycss_image_gallery_responsive)
 # Attribute Selectors
 * [應用a](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_attribute_value2)
 * [應用b](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_attribute_hyphen)
