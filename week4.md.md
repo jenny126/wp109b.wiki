@@ -245,10 +245,56 @@
   overflow: auto;
 ```
 添加overflow使物件不會溢出範圍
+### [Float Examples](https://www.w3schools.com/css/css_float_examples.asp)
 # inline-block
-## block
-## inline
-## inline-block
-# Pseudo-classes(兩個冒號)
-# Pseudo-elements(一個冒號)
+* display: inline; 在行文之間的方框，不會干擾版面的配置
+* display: inline-block; 根據設定的長寬而干擾版面配置的方框(干擾行距)
+* display: block; 直接按照設置的長寬設置文字方框，並且會自動換行
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            span.a{
+                display: inline;
+                width: 50px;
+                height: 50px;
+                padding: 2px;
+                border: 1px solid green;
+                background-color: aqua;  
+            }
+            span.b{
+                display: inline-block;
+                width: 50px;
+                height: 50px;
+                padding: 2px;
+                border: 1px solid green;
+                background-color: aqua;  
+            }
+            span.c{
+                display: block;
+                width: 50px;
+                height: 50px;
+                padding: 2px;
+                border: 1px solid green;
+                background-color: aqua;  
+            }
+        </style>
+    </head>
+    <body>
+        <h1>display: inline</h1>
+        <div>display: inlinedisplay: inlinedisplay: inlinedisplay: inlinedisplay: inlinedisplay: inlinedisplay: inlinedisplay: inlinedisplay: inline<span class="a">display: inline</span><span class="a">display: inline</span> display: inline</div>
+        <h1>display: inline-block</h1>
+        <div>display: inline-blockdisplay: inline-block<span class="b">display: inline-block</span>k<span class="b">display: inline-block</span>display: inline-block</div>
+        <h1>display: block</h1>
+        <div>display: blockdisplay: block<span class="c">display: block</span><span class="c">display: block</span>display: block</div>
+    </body>
+</html>
+```
+0413
+[補充:display的32種寫法](https://segmentfault.com/a/1190000012833458)
+# [Pseudo-classes 虛擬類別(一個冒號)](https://developer.mozilla.org/zh-TW/docs/Web/CSS/Pseudo-classes)
+ex. hover(將滑鼠移動到範圍內)  a.highlight:hover  or  div:hover
+# Pseudo-elements(兩個冒號)
+*[Pseudo-classes和Pseudo-elements說明](https://stringpiggy.hpd.io/pseudo-element-pseudo-class-difference/)*
 # Opacity / Transparency
