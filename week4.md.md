@@ -298,3 +298,12 @@ ex. hover(將滑鼠移動到範圍內)  a.highlight:hover  or  div:hover
 # Pseudo-elements(兩個冒號)
 *[Pseudo-classes和Pseudo-elements說明](https://stringpiggy.hpd.io/pseudo-element-pseudo-class-difference/)*
 # Opacity / Transparency
+## [Transparent Box](https://www.w3schools.com/css/tryit.asp?filename=trycss_transparency)
+# Navigation Bar
+* [Vertical Navigation Bar](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_vertical_fixed)
+* [Horizontal Navigation Bar ](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_horizontal_black)
+* [Horizontal Navigation Bar active](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_horizontal_black_active)
+* [Horizontal Navigation Bar some at right](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_horizontal_black_right)
+* [Horizontal Navigation Bar fixed](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_horizontal_black_fixed)
+* [Horizontal Navigation Bar sticky](https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_sticky)
+* [Horizontal Navigation Bar dropdown navbar 下拉式選單](https://www.w3schools.com/css/tryit.asp?filename=trycss_dropdown_navbar)
