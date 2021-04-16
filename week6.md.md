@@ -1,2 +1,2 @@
-var 變數
-console.log("xxx"); 
+1. var 變數
+2. console.log("xxx"); 
