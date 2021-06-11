@@ -9,7 +9,9 @@
 ```
 也可以在script內寫入founction  
 ### 利用超連結放入js檔
+```js
 <script src="檔名.js"><script>
+```
 ## <head>
 ## <body>
 .
