@@ -3,9 +3,7 @@
 ### for of
 ```js
 var a=[1,6,2,5,3,6,1];
-for (var o of a) {
-  console.log("o=", o);
-}
+for (var o of a) {console.log("o=", o);}
 ```
 ```
 o= 1
@@ -19,9 +17,7 @@ o= 1
 ### for each 
 ```js
 var a=[1,6,2,5,3,6,1];
-for (var i in a) {
-  console.log("a[%s]=%d", i, a[i]);
-}
+for (var i in a) {console.log("a[%s]=%d", i, a[i]);}
 ```
 ```
 a[0]=1
