@@ -12,10 +12,4 @@
 ```js
 <script src="檔名.js"><script>
 ```
-## <head>
-## <body>
-.
-.
-.
-# output
-# Statements
+
