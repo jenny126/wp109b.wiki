@@ -1,5 +1,5 @@
 # 課前補充
-[相關資料](https://www.gushiciku.cn/pl/phb2/zh-tw?fbclid=IwAR2XKoylUaXI8DNHjuLHpDtmXI7PQGmYseeuiOC9mAv7pXxNp9mrcx3Xk48)
+[相關資料](https://www.gushiciku.cn/pl/phb2/zh-tw?fbclid=IwAR2XKoylUaXI8DNHjuLHpDtmXI7PQGmYseeuiOC9mAv7pXxNp9mrcx3Xk48)  
 SQL 關聯式資料庫  
 NoSQL 非關聯式資料庫
 ---
