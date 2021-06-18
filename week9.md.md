@@ -31,3 +31,5 @@ console.log("f5(sub,8)="+f5(sub,8));
 ```
 [來源陳鍾誠老師的gitlab](https://gitlab.com/ccc109/wp/-/tree/master/03-js/05-fptr)
 因為f被指派為sub，a被指派為8，因此f5(sub,8)=3>>sub(8,5)
+
+![0901](https://github.com/jenny126/wp109b/blob/main/pic/0901.jpg?raw=true)
