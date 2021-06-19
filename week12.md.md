@@ -81,3 +81,21 @@ let y = x.getElementsByTagName("p");
 ```js
 const x = document.querySelectorAll("p.class");/*取得class中的p*/
 ```
+## Animation
+
+```js
+position: relative/*相對位置*/
+而position: absolute/*絕對位置*/
+而position: fix/*位置固定(指定位置裡不動)*/
+```
+[寫法](https://www.w3schools.com/js/tryit.asp?filename=tryjs_dom_animate_3)
+我的發現:
+連續按好幾下的click會出現奇怪的效果，目前我最好不要把這個放進網頁裡
+
+## DOM Events
+### [點擊改變字符](https://www.w3schools.com/js/tryit.asp?filename=tryjs_event_onclick2)、[使用函式的版本](https://www.w3schools.com/js/js_htmldom_events.asp)
+### [點擊顯示date](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events1)、[利用HTML DOM](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events2)
+### [確定快樂小餅乾有沒有被做出來](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_onload)
+### [輸入小寫轉大寫](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_onchange) >> toUpperCase()
+### [onmouseover and onmouseout](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_mouseover)
+### [onmousedown, onmouseup and onclick](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_mousedown)
