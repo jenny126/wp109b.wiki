@@ -37,7 +37,47 @@ history.forward() /*到下一頁*/
 ```js
 alert('') /*警告視窗，顯示在''內的文字*/
 confirm('') /*有確定或取消的警告視窗*/
-prompt('') /*有輸入框的警告視窗*/
+prompt('') /*有輸入框的警告視窗，可以接收輸入框內的傳回值*/
 /*也是利用/n換行*/
 ```
 使用方式的詳細可參考[這裡](https://www.w3schools.com/js/js_popup.asp)
+## [Timing Event](https://www.w3schools.com/js/js_timing.asp)
+時間事件。可在網頁中製作小時鐘或是倒數  
+[利用setinterval製作時間顯示](https://www.w3schools.com/js/tryit.asp?filename=tryjs_setinterval2)
+## [Cookies](https://www.w3schools.com/js/js_cookies.asp) 在每次傳回資料時會附上cookie>>伺服器端的
+# JS HTML DOM >>可以利用這個將網頁分部分，比較好修改
+```js
+/*取得三種不同分類的資料內容*/
+document.getElementById(id)	
+document.getElementsByTagName(name)	
+document.getElementsByClassName(name)
+```
+
+```js
+document.createElement(element)	 /*建立新的元素*/
+```
+
+```js
+document.anchors/*取得所有超連結*/
+document.body /*取的body的部分*/
+document.cookie	/*取得記錄下來的快樂小餅乾*/
+document.doctype /*取得文件的型態*/
+document.documentElement  /*取得整個文件的元素*/
+document.documentMode	/* 取得瀏覽器的模式*/
+document.documentURI	/*取得網址*/
+document.domain	/*取得網域*/
+document.forms /*取得表單*/
+```
+[要用再查](https://www.w3schools.com/js/js_htmldom_document.asp)
+##  Elements
+取得的元素都是以陣列的方式存取，若要提取出來，需要利用陣列中的內容提取法(x[0])
+```js
+document.getElementsByTagName("p"); /*取該標記的所有元素(這裡是p)*/
+```
+```js
+let x = document.getElementById("main");
+let y = x.getElementsByTagName("p");
+/* 可利用此種方式取得main底下的p*/
+```js
+const x = document.querySelectorAll("p.class");/*取得class中的p*/
+```
