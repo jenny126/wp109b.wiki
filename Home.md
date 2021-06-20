@@ -48,3 +48,5 @@
 #### [第十周JS 04](week10.md)
 #### [第十一周](week11.md)
 #### [第十二周](week12.md)
+* [JS Browser BOM](https://github.com/jenny126/wp109b/wiki/week12.md#js-browser-bom)
+* [JS HTML DOM](https://github.com/jenny126/wp109b/wiki/week12.md#js-html-dom-%E5%8F%AF%E4%BB%A5%E5%88%A9%E7%94%A8%E9%80%99%E5%80%8B%E5%B0%87%E7%B6%B2%E9%A0%81%E5%88%86%E9%83%A8%E5%88%86%E6%AF%94%E8%BC%83%E5%A5%BD%E4%BF%AE%E6%94%B9)
