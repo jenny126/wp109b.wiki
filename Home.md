@@ -1,11 +1,11 @@
 # 筆記
 
-#### [第一周 git](week1.md)
+#### [第一周 git](week1.md)2/26
 * [push](https://github.com/jenny126/wp109b/wiki/week1.md#git-push-%E6%AD%A5%E9%A9%9F)
-#### [第二周 Html](week2.md)
+#### [第二周 Html](week2.md)3/5
 
-#### [第二周 git](week2-2.md)
-#### [第三周 CSS 1](week3.md)
+#### [第二周 git](week2-2.md)3/5
+#### [第三周 CSS 1](week3.md)3/12
 * [CSS Introduction](https://github.com/jenny126/wp109b/wiki/week3.md#css-introduction)
 * [Selectors 選擇器](https://github.com/jenny126/wp109b/wiki/week3.md#selectors-%E9%81%B8%E6%93%87%E5%99%A8)
 * [註解 Comment](https://github.com/jenny126/wp109b/wiki/week3.md#%E8%A8%BB%E8%A7%A3-comment0306)
@@ -26,7 +26,7 @@
 * [width and max-width](https://github.com/jenny126/wp109b/wiki/week3.md#width-and-max-width)
 * [position](https://github.com/jenny126/wp109b/wiki/week3.md#position)
 * [Overflow](https://github.com/jenny126/wp109b/wiki/week3.md#overflow)
-#### [第四周 CSS 2](week4.md)
+#### [第四周 CSS 2](week4.md)3/19
 * [combinators](https://github.com/jenny126/wp109b/wiki/week4.md#combinators)
 * [overflow](https://github.com/jenny126/wp109b/wiki/week4.md#overflow)
 * [float](https://github.com/jenny126/wp109b/wiki/week4.md#float)
@@ -40,13 +40,18 @@
 * [Website Layout](https://github.com/jenny126/wp109b/wiki/week4.md#website-layout)
 * [Rounded Corners](https://github.com/jenny126/wp109b/wiki/week4.md#rounded-corners)
 * [Transitions](https://github.com/jenny126/wp109b/wiki/week4.md#transitions)
-#### [第五周 JS 01](week5.md)
+#### [第五周 JS 01](week5.md)3/26
 * [開發者工具](https://github.com/jenny126/wp109b/wiki/week5.md#%E9%96%8B%E7%99%BC%E8%80%85%E5%B7%A5%E5%85%B7)
 * [用法](https://github.com/jenny126/wp109b/wiki/week5.md#%E7%94%A8%E6%B3%95)
-#### [第八周JS 02](week8.md)
-#### [第九周JS 03](week9.md)
-#### [第十周JS 04](week10.md)
-#### [第十一周](week11.md)
-#### [第十二周](week12.md)
+#### [第八周JS 02](week8.md)4/16
+#### [第九周JS 03](week9.md)4/23
+#### [第十周JS 04](week10.md)4/30
+#### [第十一周](week11.md)5/7
+#### [第十二周JS 05](week12.md)5/14
 * [JS Browser BOM](https://github.com/jenny126/wp109b/wiki/week12.md#js-browser-bom)
 * [JS HTML DOM](https://github.com/jenny126/wp109b/wiki/week12.md#js-html-dom-%E5%8F%AF%E4%BB%A5%E5%88%A9%E7%94%A8%E9%80%99%E5%80%8B%E5%B0%87%E7%B6%B2%E9%A0%81%E5%88%86%E9%83%A8%E5%88%86%E6%AF%94%E8%BC%83%E5%A5%BD%E4%BF%AE%E6%94%B9)
+#### [第十三周JS 06](week13.md)5/21
+#### [第十四周JS 07](week14.md)5/28
+#### [第十五周JS 08](week15.md)6/4
+#### [第十六周JS 09](week16.md)6/11
+#### [第十七周](week17.md)6/18
