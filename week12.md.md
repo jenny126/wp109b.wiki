@@ -99,3 +99,18 @@ position: relative/*相對位置*/
 ### [輸入小寫轉大寫](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_onchange) >> toUpperCase()
 ### [onmouseover and onmouseout](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_mouseover)
 ### [onmousedown, onmouseup and onclick](https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_mousedown)
+##  [EventListener](https://www.w3schools.com/js/js_htmldom_eventlistener.asp)
+```js
+addEventListener()
+```
+可以增加許多founction
+像下面這樣
+```js
+element.addEventListener("click", Function1);
+element.addEventListener("click", Function2);
+```
+resize是指螢幕大小改變
+```js
+removeEventListener() 
+```
+取消掉某個事件觸發後會發生的founction
