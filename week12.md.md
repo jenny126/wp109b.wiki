@@ -114,3 +114,32 @@ resize是指螢幕大小改變
 removeEventListener() 
 ```
 取消掉某個事件觸發後會發生的founction
+## [Navigation](https://www.w3schools.com/js/js_htmldom_navigation.asp)   >>效能高，占較少記憶體
+19歲的怠惰廢物說自己看得懂那個父子的結構，阿以後用到的我應該也看得懂所以不放圖了，希望以後的我不會繼續英文殘廢(這個是19歲的我的英文殘廢也看得懂了，未來的我看不懂請反省)
+
+```js
+parentNode/*取副節點*/
+childNodes[nodenumber]/*取第幾個子*/
+firstChild/*取第一個子*/
+lastChild/*取最後一個子*/
+nextSibling/*取下一個兄弟*/
+previousSibling/*取前一個兄弟*/
+```
+## [Nodes](https://www.w3schools.com/js/js_htmldom_nodes.asp)
+```js
+appendChild()/*附加為最後一個子元素*/
+insertBefore() /*成為第一個子元素*/
+a.removeChild(b)/*刪除子元素，先定義a是父，b是子*/
+```
+[老師的講解](https://github.com/ccccourse/wp109b/issues/8#issuecomment-840977828)appendChild  
+[老師的講解2](https://github.com/ccccourse/wp109b/issues/8#issuecomment-840978737)insertBefore  
+## [removeChild](https://www.w3schools.com/js/js_htmldom_collections.asp)集合
+
+```js
+const P=document.getElementsByTagName("p");
+P[0];
+```
+取得P中第一個子元素
+* length可以取得有多少子元素在內
+[改變所有p的顏色](https://www.w3schools.com/js/tryit.asp?filename=tryjs_dom_htmlcollection_loop)>>利用for迴圈
+他像是陣列，但又不是陣列(Node List 也是)
